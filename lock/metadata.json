@@ -75,7 +75,7 @@
         "auctex-devel@gnu.org"
       ]
     },
-    "narHash": "sha256-DPDbAKCma1EUcWHLq52fiDvqCda6HNY6XIgBBpD4BJ0=",
+    "narHash": "sha256-QTzs6FkY25WAQcU+Vq93uWoa4dUvF0smncPey5YNNdU=",
     "packageRequires": {
       "emacs": "28.1"
     },
@@ -563,7 +563,7 @@
       "description": "Highlight uncommitted changes using VC",
       "homepage": "https://github.com/dgutov/diff-hl"
     },
-    "narHash": "sha256-Z0HBuwnB3f9AstZqSGxZiJWT85+Bp/XELqiZlRszhPk=",
+    "narHash": "sha256-aBUMnVML0I6JIMuqyXup7jv+Zy/OWI2qJIEVgXrQD8k=",
     "packageRequires": {
       "cl-lib": "0.2",
       "emacs": "27.1"
@@ -575,7 +575,7 @@
     "meta": {
       "description": "Wrapper for difftastic"
     },
-    "narHash": "sha256-x/TC+6LdJRuKKcCRkQzki6GIg+FDuKfJWoS3QblssTc=",
+    "narHash": "sha256-gXHjaBNuTIvKT5lb4GYK864ZFbcDOzgCV0ZFTjg90s4=",
     "packageRequires": {
       "compat": "29.1.4.2",
       "emacs": "28.1",
@@ -679,7 +679,7 @@
         "Philippe Vaucher <philippe.vaucher@gmail.com>"
       ]
     },
-    "narHash": "sha256-XENk0HIcPlljVEB18igdxNeTETwwAHXAkmCXN/Olxg4=",
+    "narHash": "sha256-N+gylYyXdy+b8jEG/a572D0ZRMFYv5sAwkwp55NyNAI=",
     "packageRequires": {
       "aio": "1.2",
       "dash": "2.19.1",
@@ -688,7 +688,7 @@
       "tablist": "1.1",
       "transient": "0.4.3"
     },
-    "version": "2.5.0"
+    "version": "2.6.0"
   },
   "dtw-mode": {
     "author": "ril",
@@ -807,16 +807,16 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-wcjmJTW/YNOMHhWq1YeRBu0aTFp9snlKFNbILDeZdTg=",
+    "narHash": "sha256-4onxQypSuBaId0DNVTHwjC74fi/+Oc2Xk8MMS7kiM00=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
-      "llm": "0.31.1",
+      "llm": "0.33.0",
       "plz": "0.8",
       "transient": "0.7",
       "yaml": "1.2.3"
     },
-    "version": "1.33.1"
+    "version": "1.34.1"
   },
   "embark": {
     "author": "Omar Antolín Camarena <omar@matem.unam.mx>",
@@ -879,7 +879,7 @@
         "url": "https://spdx.org/licenses/Apache-2.0.html"
       }
     },
-    "narHash": "sha256-sWWsaXEtp0W2UJhetELyablHU8Ro0tRxSWl1XXr6jBA=",
+    "narHash": "sha256-MUKlHuc9AJEjnIIjOjUvvqHOzknhg5hXMsnOa5vYT5Q=",
     "packageRequires": {
       "emacs": "27.1"
     },
@@ -988,7 +988,7 @@
         "Spencer Baugh <sbaugh@janestreet.com>"
       ]
     },
-    "narHash": "sha256-CGW/jVaQVqjVARW/PxYzsiy4viD5bMlMyEdfsMCvxkY=",
+    "narHash": "sha256-snjRpzphxocrqAcw0Fk0fGoDpVe+Iq8DUSL7nqjtn0c=",
     "packageRequires": {
       "eldoc": "1.14.0",
       "emacs": "26.1",
@@ -1130,7 +1130,7 @@
       "description": "A Haskell editing mode",
       "homepage": "https://github.com/haskell/haskell-mode"
     },
-    "narHash": "sha256-VOBoAe51YtMN8n6Cw+YdPbS0PkrpZIt4T6t5j0SUmCc=",
+    "narHash": "sha256-IAOtIpXNJXtTcBn3gqodISy2UkMclBcbqbZZNWHoK3k=",
     "packageRequires": {
       "emacs": "25.1"
     },
@@ -1231,7 +1231,7 @@
   "imaxima": {
     "author": null,
     "meta": {},
-    "narHash": "sha256-DdA52dyATUsToVflB7ZDH98xUX8Tt/oTQT0KPe4EnKQ=",
+    "narHash": "sha256-GUYzQ+s2AEHn98QzmagsGke6O6uIV7BoAdiH+rf8rbM=",
     "packageRequires": {},
     "version": null
   },
@@ -1296,7 +1296,7 @@
     "meta": {
       "description": "JSON-RPC library"
     },
-    "narHash": "sha256-8iZFOECly6vMgCDClXqefkh5UmAaddMvE4hd9w3D3Ss=",
+    "narHash": "sha256-gOGNeXoYkStfY9+Te/Md5rvwnj8Khi5sdJzDAtWEjW4=",
     "packageRequires": {
       "emacs": "25.2"
     },
@@ -1405,7 +1405,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-9D/AzWxvIryit+/b7F/ya2pfSWjl+jHv7aF/FMDBgDo=",
+    "narHash": "sha256-J5nDhRojQNBYLXD/QPuAzkmCmNFCgBj/gABLb4c7dE8=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -1472,7 +1472,7 @@
         "Kyle Meyer <kyle@kyleam.com>"
       ]
     },
-    "narHash": "sha256-laE0EKF5a5gWhj0+HEjKnBRnvncfnJEtmQrWBykua6c=",
+    "narHash": "sha256-+D46nS1pM0c4iJ5ppC7pOugaCatnaHYT4U5BImnDM0c=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1517,7 +1517,7 @@
         "Jonas Bernoulli <emacs.magit@jonas.bernoulli.dev>"
       ]
     },
-    "narHash": "sha256-laE0EKF5a5gWhj0+HEjKnBRnvncfnJEtmQrWBykua6c=",
+    "narHash": "sha256-+D46nS1pM0c4iJ5ppC7pOugaCatnaHYT4U5BImnDM0c=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1552,7 +1552,7 @@
         "Jason R. Blevins <jblevins@xbeta.org>"
       ]
     },
-    "narHash": "sha256-HQgBlx8seRHv4nxc4TdxtsQxrY3IMRVVmEjqKJrHIo0=",
+    "narHash": "sha256-H94tRqmrhrOZb7VnUPCw2fVSIdVNzPZoW9WfHYt50Yw=",
     "packageRequires": {
       "emacs": "28.1"
     },
@@ -1597,18 +1597,18 @@
       "description": "Shell/Comint alternative based on term.el",
       "homepage": "http://github.com/szermatt/mistty"
     },
-    "narHash": "sha256-XEY+Y+bV4XlKVqOhdhlwtts5cZaL/6nI6h8nyRLvf1E=",
+    "narHash": "sha256-SQ01SiWuKVHF/YCrUbzsAzyZLJdYnMBnC6R4Fg+zdM4=",
     "packageRequires": {
       "emacs": "29.1"
     },
-    "version": "2.2.1"
+    "version": "2.4.0"
   },
   "mozc": {
     "author": null,
     "meta": {
       "description": "minor mode to input Japanese with Mozc"
     },
-    "narHash": "sha256-+R7LQYgQohyyq3ofw55yiMYv5gFkBj/iXQRAn0TwECM=",
+    "narHash": "sha256-ieFLOoLSaXreCyU4qoBanPIzJVVB5jkRWZhxVMvSabc=",
     "packageRequires": {
       "emacs": "24.3"
     },
@@ -1635,7 +1635,7 @@
       "description": "Emacs Nerd Font Icons Library",
       "homepage": "https://github.com/rainstormstudio/nerd-icons.el"
     },
-    "narHash": "sha256-RA5u8Eb+EhPRLLSsQ08+9R0qpBcMj9m/cVpgzCTovaM=",
+    "narHash": "sha256-RK9rBNwdbt1RaPtoSiBOu2JJyinNXu9nnXNv+flLbHI=",
     "packageRequires": {
       "emacs": "25.1"
     },
@@ -1647,7 +1647,7 @@
       "description": "Add icons to completion candidates",
       "homepage": "https://github.com/rainstormstudio/nerd-icons-completion"
     },
-    "narHash": "sha256-DoQ3k+k/D7HXYGBQNFGyEWEb/p0ETJ444x3j320doI0=",
+    "narHash": "sha256-pRMNTtfl6yC3bk6D8eEix9ErF5/Q8cySJMkuJCfvpQ0=",
     "packageRequires": {
       "compat": "30",
       "emacs": "25.1",
@@ -1744,7 +1744,7 @@
         "Omar Antolín Camarena <omar@matem.unam.mx>, Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-sc0IH8rwLuriqkK7SKi3js+qSnrzeNNWUcoffL71ObE=",
+    "narHash": "sha256-b1tQ6FfbEyu/kEqpJY6UEYQm5qeM+04bJgoKfXLCxKk=",
     "packageRequires": {
       "compat": "31",
       "emacs": "27.1"
@@ -1760,7 +1760,7 @@
         "Ihor Radchenko <yantar92@posteo.net>"
       ]
     },
-    "narHash": "sha256-F/AymaBmBQiR6v3hcbCZvB71GZGX+P3Dq615e1MgEkQ=",
+    "narHash": "sha256-/On+Qpt6oiDZ5YAu6JpmfyRHw6mbvR0n9WmcCXtv9bY=",
     "packageRequires": {
       "emacs": "28.2"
     },
@@ -1800,7 +1800,7 @@
       "description": "Zenn flavored markdown backend for org export engine",
       "homepage": "https://github.com/conao3/ox-zenn.el"
     },
-    "narHash": "sha256-3sRygNVF0rSMgGQ0mNlfjyNGHfEIJjk8BqtJyu+lXuQ=",
+    "narHash": "sha256-HY7RdnAGgDM1Mvm8OXz6zVmvW5/iPffKIkPVPDwu/AM=",
     "packageRequires": {
       "emacs": "29.1",
       "org": "9.0"
@@ -2114,11 +2114,11 @@
         "Philip Kaludercic <philipk@posteo.net>"
       ]
     },
-    "narHash": "sha256-lLeKsLFf1+Bjk6ETq+0Nncw6DPOVxE49cAexdLAr/5U=",
+    "narHash": "sha256-MlQUokifh4S4xsA2UsKy4ZT6YfIl/UTg+xFpCgovvHk=",
     "packageRequires": {
       "emacs": "26.1"
     },
-    "version": "1.5.0"
+    "version": "1.5.1"
   },
   "shell-pop": {
     "author": "Kazuo YAGI <kazuo.yagi@gmail.com>",
@@ -2233,7 +2233,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-TwGFa+Cp1b8VJkMDvBnW2tT10S2aDrOFNHrvz8ZF26Q=",
+    "narHash": "sha256-6kRGJkYmRwHXQkjFqSHA1UUrrQ+Ljqcjjqs/O7/WKkI=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -2321,7 +2321,7 @@
         "Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-3m/Jc/mM8b8+3dsILzAiBm/eGqRqLUFQDfU4MEEm1a0=",
+    "narHash": "sha256-mETrlDUPB8rlgKANdydsGRQk+FmZoWCYJOOv22u+Rrg=",
     "packageRequires": {
       "compat": "31",
       "emacs": "29.1"
@@ -2371,7 +2371,7 @@
         "Boris Buliga <boris@d12frosted.io>"
       ]
     },
-    "narHash": "sha256-FLJlMNcDUViQ3PASs8L5gi/d5ipKVmzqIdp9576SU/8=",
+    "narHash": "sha256-VEtKQmlHAlUw6BRm76MatlZKGn0sj+fYevc3Ve1sG1s=",
     "packageRequires": {
       "emacs": "29.1"
     },
@@ -2386,7 +2386,7 @@
         "Yuan Fu <casouri@gmail.com>"
       ]
     },
-    "narHash": "sha256-JTadqeCqHHM5iFHXd8UdSCanfkAD8ai2R6a07osPMO0=",
+    "narHash": "sha256-yFGnbjRju8aEa8BjRJ0CPd34tG2AWVcX7HDjdgChSfA=",
     "packageRequires": {
       "emacs": "28.1"
     },
