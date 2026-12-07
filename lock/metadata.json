@@ -75,7 +75,7 @@
         "auctex-devel@gnu.org"
       ]
     },
-    "narHash": "sha256-QTzs6FkY25WAQcU+Vq93uWoa4dUvF0smncPey5YNNdU=",
+    "narHash": "sha256-jo5Dmy/s4FASW3QDKitQO+AxAkAWH16vH5kMbnsl6fs=",
     "packageRequires": {
       "emacs": "28.1"
     },
@@ -485,7 +485,7 @@
         "Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-JXn4fD3hX8n2/ICs3JkqiZTyvGBjVA87vNZN4APLKyc=",
+    "narHash": "sha256-ZYUDI9IBVKr3WOWl0fkWhJMnDPYZ5A+B94rvAd9NogU=",
     "packageRequires": {
       "compat": "31",
       "emacs": "29.1"
@@ -679,7 +679,7 @@
         "Philippe Vaucher <philippe.vaucher@gmail.com>"
       ]
     },
-    "narHash": "sha256-N+gylYyXdy+b8jEG/a572D0ZRMFYv5sAwkwp55NyNAI=",
+    "narHash": "sha256-PrPd0SFLCaGmTNyOFO1qabT3sVjkF0Yzue1QYTUeaUI=",
     "packageRequires": {
       "aio": "1.2",
       "dash": "2.19.1",
@@ -857,7 +857,7 @@
     "meta": {
       "description": "Buffer-local `direnv' support with choice of sync/async"
     },
-    "narHash": "sha256-nd1cEkPDYFwSmiLIEFCv+3ataSiX9yaFpUXrRwYnsnE=",
+    "narHash": "sha256-JKOB34WkNKhYAWm3RFG6CjwDtZziRqaJk/icF1wJGEA=",
     "packageRequires": {
       "emacs": "28.1",
       "inheritenv": "0.1"
@@ -879,7 +879,7 @@
         "url": "https://spdx.org/licenses/Apache-2.0.html"
       }
     },
-    "narHash": "sha256-MUKlHuc9AJEjnIIjOjUvvqHOzknhg5hXMsnOa5vYT5Q=",
+    "narHash": "sha256-y+e6GXU7CUiHf/ypHDaSodnW2TXppXpgrpGez9n9EdY=",
     "packageRequires": {
       "emacs": "27.1"
     },
@@ -1130,7 +1130,7 @@
       "description": "A Haskell editing mode",
       "homepage": "https://github.com/haskell/haskell-mode"
     },
-    "narHash": "sha256-IAOtIpXNJXtTcBn3gqodISy2UkMclBcbqbZZNWHoK3k=",
+    "narHash": "sha256-sWwNJvRNagcgd0XvaOz1KjQbGt0zd0SrLQFHDv5T19M=",
     "packageRequires": {
       "emacs": "25.1"
     },
@@ -1231,7 +1231,7 @@
   "imaxima": {
     "author": null,
     "meta": {},
-    "narHash": "sha256-GUYzQ+s2AEHn98QzmagsGke6O6uIV7BoAdiH+rf8rbM=",
+    "narHash": "sha256-G8aYjlO0Lb/wi+7Bdi88eMiH0vgFUjfU+2IAVv9k2UQ=",
     "packageRequires": {},
     "version": null
   },
@@ -1405,7 +1405,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-J5nDhRojQNBYLXD/QPuAzkmCmNFCgBj/gABLb4c7dE8=",
+    "narHash": "sha256-JBKZO8RS32o/l1yAGKq74jzP8h1foSRLz5WO4x7h06o=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -1413,7 +1413,7 @@
       "plz-event-source": "0.1.1",
       "plz-media-type": "0.2.1"
     },
-    "version": "0.34.0"
+    "version": "0.34.2"
   },
   "lv": {
     "author": "Oleh Krehel",
@@ -1472,7 +1472,7 @@
         "Kyle Meyer <kyle@kyleam.com>"
       ]
     },
-    "narHash": "sha256-+D46nS1pM0c4iJ5ppC7pOugaCatnaHYT4U5BImnDM0c=",
+    "narHash": "sha256-D0ulBVwTHZREThVGENd73hJCUK/cRljv2/CkhJtBGgs=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1517,7 +1517,7 @@
         "Jonas Bernoulli <emacs.magit@jonas.bernoulli.dev>"
       ]
     },
-    "narHash": "sha256-+D46nS1pM0c4iJ5ppC7pOugaCatnaHYT4U5BImnDM0c=",
+    "narHash": "sha256-D0ulBVwTHZREThVGENd73hJCUK/cRljv2/CkhJtBGgs=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1585,7 +1585,7 @@
       "description": "Japanese incremental search through dynamic pattern expansion",
       "homepage": "https://github.com/emacs-jp/migemo"
     },
-    "narHash": "sha256-wtjgwVb3ZXYA1kujURiUAdIEdrU9cdUtlkplVCJXInI=",
+    "narHash": "sha256-VzLpq+PPcWsFXCe9FuD0QWLuVIBgMtvrCq7/Eyli8M4=",
     "packageRequires": {
       "emacs": "25"
     },
@@ -1597,18 +1597,18 @@
       "description": "Shell/Comint alternative based on term.el",
       "homepage": "http://github.com/szermatt/mistty"
     },
-    "narHash": "sha256-SQ01SiWuKVHF/YCrUbzsAzyZLJdYnMBnC6R4Fg+zdM4=",
+    "narHash": "sha256-DJkHYRkJMedidqCwDYOkMDH3eknV/it3HAeDwl2HEpo=",
     "packageRequires": {
       "emacs": "29.1"
     },
-    "version": "2.4.0"
+    "version": "2.4.2snapshot"
   },
   "mozc": {
     "author": null,
     "meta": {
       "description": "minor mode to input Japanese with Mozc"
     },
-    "narHash": "sha256-ieFLOoLSaXreCyU4qoBanPIzJVVB5jkRWZhxVMvSabc=",
+    "narHash": "sha256-sE59LiEkiBq3/p2yIrWUfQw9dC9aTkRg+nSjXRRIg1o=",
     "packageRequires": {
       "emacs": "24.3"
     },
@@ -1797,10 +1797,10 @@
   "ox-zenn": {
     "author": "Naoya Yamashita <conao3@gmail.com>",
     "meta": {
-      "description": "Zenn flavored markdown backend for org export engine",
+      "description": "Export Org files to Zenn Markdown",
       "homepage": "https://github.com/conao3/ox-zenn.el"
     },
-    "narHash": "sha256-HY7RdnAGgDM1Mvm8OXz6zVmvW5/iPffKIkPVPDwu/AM=",
+    "narHash": "sha256-HYS6kW6HQHV66irxJ1RZnmPoQgxqL5tpkMjqcK8SVnI=",
     "packageRequires": {
       "emacs": "29.1",
       "org": "9.0"
@@ -1992,7 +1992,7 @@
     "meta": {
       "description": "Define commands which run reformatters on the current buffer"
     },
-    "narHash": "sha256-UyjV9ODjPQ2IewC6OHfrANHU+FNvGhbZESUUmUfeSco=",
+    "narHash": "sha256-vhLF2EgaYNf65kNhCgF310BxBc/j/XzpafabScnVDy0=",
     "packageRequires": {
       "emacs": "24.3"
     },
@@ -2233,7 +2233,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-6kRGJkYmRwHXQkjFqSHA1UUrrQ+Ljqcjjqs/O7/WKkI=",
+    "narHash": "sha256-izFEAK7VpZiWmmhtjID/ctojrqi5Fho/fCmDcTzf278=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -2321,7 +2321,7 @@
         "Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-mETrlDUPB8rlgKANdydsGRQk+FmZoWCYJOOv22u+Rrg=",
+    "narHash": "sha256-TeXcOikoNXPD3ksVydLABLhBnXQj3cdRG6pzztQMmXo=",
     "packageRequires": {
       "compat": "31",
       "emacs": "29.1"
@@ -2433,7 +2433,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-vUhRVtHV0pkGxhUr9cPkVyVmmQ6RqvKQ2HymO2DB6SA=",
+    "narHash": "sha256-McDc5SZ8ujfoqavQenTh+a2aNmn/ropseRl8otDU8TA=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
