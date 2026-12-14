@@ -21,11 +21,11 @@
     "epkgs": {
       "flake": false,
       "locked": {
-        "lastModified": 1796591818,
-        "narHash": "sha256-8sVCo0kNOOlFVHH4zoBRY0ifGuke6ns05uWbzsnAzfw=",
+        "lastModified": 1797186380,
+        "narHash": "sha256-hlNVz9SgUngZ6H4V7t/aWGmQeMykDmgBYPk6AkLRjqI=",
         "owner": "emacsmirror",
         "repo": "epkgs",
-        "rev": "51fb4bb62919c65ec3ea22b3014b23b1da9ecc15",
+        "rev": "9df0ba2753e5e1bdb84f11f0edcfb8964c9c48c0",
         "type": "github"
       },
       "original": {
@@ -71,11 +71,11 @@
     "gnu-elpa": {
       "flake": false,
       "locked": {
-        "lastModified": 1795963553,
-        "narHash": "sha256-ndmG0KGq9ea3iuisaOZxhRHB7p02DA4nHE/kajJDZdE=",
+        "lastModified": 1797107510,
+        "narHash": "sha256-jjtoilX9CG1zk2PJwgsjoeMnscLXAkL3WACHjxOxQfI=",
         "owner": "elpa-mirrors",
         "repo": "elpa",
-        "rev": "62c288038be79caf02c2395a09cfc56c4faedeb5",
+        "rev": "72583e0d3050af29c06c654470d935d0c58564d8",
         "type": "github"
       },
       "original": {
@@ -87,11 +87,11 @@
     "melpa": {
       "flake": false,
       "locked": {
-        "lastModified": 1796586526,
-        "narHash": "sha256-NcL7BiAAEA5uK/MEzDsRs52CX2osUm8BLZflumz//7w=",
+        "lastModified": 1797180515,
+        "narHash": "sha256-pQvfC+kvMDpD/GTrPubLR03CTLjS50ah8q/LkLFuE6Q=",
         "owner": "melpa",
         "repo": "melpa",
-        "rev": "cf771ec0567b064b98838a1c4995cc23344dd8eb",
+        "rev": "4c60f93eca5c5bbe1e98472782bba808d44776b9",
         "type": "github"
       },
       "original": {
