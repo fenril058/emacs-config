@@ -75,7 +75,7 @@
         "auctex-devel@gnu.org"
       ]
     },
-    "narHash": "sha256-jo5Dmy/s4FASW3QDKitQO+AxAkAWH16vH5kMbnsl6fs=",
+    "narHash": "sha256-3ENLZaJSJ8cHQTh1stYegsk5OVisYDvfdkw1+7ArJl4=",
     "packageRequires": {
       "emacs": "28.1"
     },
@@ -466,7 +466,7 @@
         "Bozhidar Batsov <bozhidar@batsov.dev>"
       ]
     },
-    "narHash": "sha256-RJQqhTNt9c5xP/3YlYhJWlcgV4zDnQMqLQUK/2Semsw=",
+    "narHash": "sha256-CK/kPDXmN0FmhQeRCrN7u73XQZqG38Id/EdDZR999MA=",
     "packageRequires": {
       "compat": "30",
       "editorconfig": "0.8.2",
@@ -474,7 +474,7 @@
       "jsonrpc": "1.0.14",
       "track-changes": "1.4"
     },
-    "version": "0.10.0"
+    "version": "0.10.2"
   },
   "corfu": {
     "author": "Daniel Mendler <mail@daniel-mendler.de>",
@@ -754,26 +754,26 @@
         "João Távora <joaotavora@gmail.com>"
       ]
     },
-    "narHash": "sha256-EezwIW+9AdrnFWuttoePxX+9iYqMYLaj2uHRIMQcI1k=",
+    "narHash": "sha256-5VoDjj7pb1d2Hzd6QyaaO8nZ0PI7LYYspa9FkOtDNsA=",
     "packageRequires": {
       "eldoc": "1.16.0",
       "emacs": "26.3",
       "external-completion": "0.1",
       "flymake": "1.4.8",
-      "jsonrpc": "1.0.30",
+      "jsonrpc": "1.0.31",
       "project": "0.11.2",
-      "refactor": "0.1.1",
+      "refactor": "0.1.2",
       "seq": "2.23",
       "xref": "1.8.0"
     },
-    "version": "1.26"
+    "version": "1.27"
   },
   "eldoc": {
     "author": "Noah Friedman <friedman@splode.com>",
     "meta": {
       "description": "Show function arglist or variable docstring in echo area"
     },
-    "narHash": "sha256-Byy5pTKIG2out93Qal5JCN01mOgc24JVRbOqO8uvmjU=",
+    "narHash": "sha256-ZGhbi+v7zZ+CO5bTHRVRHEkoTAuqbaDusnHQdwQyRl4=",
     "packageRequires": {
       "emacs": "26.3"
     },
@@ -807,7 +807,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-4onxQypSuBaId0DNVTHwjC74fi/+Oc2Xk8MMS7kiM00=",
+    "narHash": "sha256-uHHi3Er34q5h2OUPM+iC+TVv9mLNubtA3sSdYXLxjto=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -816,7 +816,7 @@
       "transient": "0.7",
       "yaml": "1.2.3"
     },
-    "version": "1.34.1"
+    "version": "1.35.0"
   },
   "embark": {
     "author": "Omar Antolín Camarena <omar@matem.unam.mx>",
@@ -879,7 +879,7 @@
         "url": "https://spdx.org/licenses/Apache-2.0.html"
       }
     },
-    "narHash": "sha256-y+e6GXU7CUiHf/ypHDaSodnW2TXppXpgrpGez9n9EdY=",
+    "narHash": "sha256-ygN0Rr83GPlpjEAs8drX3JeEMe+iipahGKQBH1c4Y+8=",
     "packageRequires": {
       "emacs": "27.1"
     },
@@ -988,7 +988,7 @@
         "Spencer Baugh <sbaugh@janestreet.com>"
       ]
     },
-    "narHash": "sha256-snjRpzphxocrqAcw0Fk0fGoDpVe+Iq8DUSL7nqjtn0c=",
+    "narHash": "sha256-6Hk7SFLEAUc3bPW8BCYmOkE+3wmPUlYfKVF6T7eG3IY=",
     "packageRequires": {
       "eldoc": "1.14.0",
       "emacs": "26.1",
@@ -1231,7 +1231,7 @@
   "imaxima": {
     "author": null,
     "meta": {},
-    "narHash": "sha256-G8aYjlO0Lb/wi+7Bdi88eMiH0vgFUjfU+2IAVv9k2UQ=",
+    "narHash": "sha256-mJXI55F5GV5Om4yeraN5M1pOkavbx0m9KFF6X/j+h/k=",
     "packageRequires": {},
     "version": null
   },
@@ -1296,11 +1296,11 @@
     "meta": {
       "description": "JSON-RPC library"
     },
-    "narHash": "sha256-gOGNeXoYkStfY9+Te/Md5rvwnj8Khi5sdJzDAtWEjW4=",
+    "narHash": "sha256-oOCovMYF1wQ/WkGHsiDAwm24O1YoRxb3OdgEUfpCBqY=",
     "packageRequires": {
       "emacs": "25.2"
     },
-    "version": "1.0.30"
+    "version": "1.0.31"
   },
   "just-mode": {
     "author": "Leon Barrett (leon@barrettnexus.com)",
@@ -1405,7 +1405,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-JBKZO8RS32o/l1yAGKq74jzP8h1foSRLz5WO4x7h06o=",
+    "narHash": "sha256-wyMAGLMWCBsjqahfPTlOzRpzmUfdTIV35sJDBhd0awY=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -1472,7 +1472,7 @@
         "Kyle Meyer <kyle@kyleam.com>"
       ]
     },
-    "narHash": "sha256-D0ulBVwTHZREThVGENd73hJCUK/cRljv2/CkhJtBGgs=",
+    "narHash": "sha256-W3ZG0fYdBg4zbpihVwa50euPO7opPvfhj6tLFo+dJSQ=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1517,7 +1517,7 @@
         "Jonas Bernoulli <emacs.magit@jonas.bernoulli.dev>"
       ]
     },
-    "narHash": "sha256-D0ulBVwTHZREThVGENd73hJCUK/cRljv2/CkhJtBGgs=",
+    "narHash": "sha256-W3ZG0fYdBg4zbpihVwa50euPO7opPvfhj6tLFo+dJSQ=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1536,7 +1536,7 @@
         "Omar Antolín Camarena <omar@matem.unam.mx>, Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-SLAAHWsXjUOJsdYVHJi9ZB7yrNkvAjIfibBWQu+WbjA=",
+    "narHash": "sha256-C3UEKF+IYMLYx6l9yr+GP8Dp3Zzu4EGiiiDb81+JUUE=",
     "packageRequires": {
       "compat": "31",
       "emacs": "29.1"
@@ -1597,18 +1597,18 @@
       "description": "Shell/Comint alternative based on term.el",
       "homepage": "http://github.com/szermatt/mistty"
     },
-    "narHash": "sha256-DJkHYRkJMedidqCwDYOkMDH3eknV/it3HAeDwl2HEpo=",
+    "narHash": "sha256-wwQk5s/HVzijL5wskylRk6PbLG67mgLHu4vnBBh2vRI=",
     "packageRequires": {
       "emacs": "29.1"
     },
-    "version": "2.4.2snapshot"
+    "version": "2.5.1snapshot"
   },
   "mozc": {
     "author": null,
     "meta": {
       "description": "minor mode to input Japanese with Mozc"
     },
-    "narHash": "sha256-sE59LiEkiBq3/p2yIrWUfQw9dC9aTkRg+nSjXRRIg1o=",
+    "narHash": "sha256-H3PMT8dLddV5bV5H1tgc5JnCECC9P3aemfvj0uqNJxo=",
     "packageRequires": {
       "emacs": "24.3"
     },
@@ -1800,7 +1800,7 @@
       "description": "Export Org files to Zenn Markdown",
       "homepage": "https://github.com/conao3/ox-zenn.el"
     },
-    "narHash": "sha256-HYS6kW6HQHV66irxJ1RZnmPoQgxqL5tpkMjqcK8SVnI=",
+    "narHash": "sha256-c9Kt5LPer3bN21C+Ppv3W1NVJg71D59hVZekAGkK1pE=",
     "packageRequires": {
       "emacs": "29.1",
       "org": "9.0"
@@ -1980,12 +1980,12 @@
     "meta": {
       "description": "Language-agnostic refactoring interface"
     },
-    "narHash": "sha256-sc2pgEtendXWEnLhgI3+LQ+8e5DQ2y3nqm8AbN+Z0qY=",
+    "narHash": "sha256-LoPCVSq6ml7Rmwil0zdRLhZuUIqbHZulwNCsf0z0NlQ=",
     "packageRequires": {
       "eldoc": "1.14.0",
       "emacs": "26.3"
     },
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "reformatter": {
     "author": "Steve Purcell <steve@sanityinc.com>",
@@ -2198,9 +2198,9 @@
         "Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-jit2s7AHXBeNNYGA5N7CqbRWKSTsKE8kft2WREjfoG0=",
+    "narHash": "sha256-+y0s6/YiKyvZz7KrnW0Zg8vy1494L+UjbZZOlodd4k4=",
     "packageRequires": {
-      "emacs": "31.1",
+      "emacs": "30.2",
       "tempel": "0.5"
     },
     "version": "0.3"
@@ -2433,14 +2433,14 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-McDc5SZ8ujfoqavQenTh+a2aNmn/ropseRl8otDU8TA=",
+    "narHash": "sha256-vNum6v7iTegFSmzX9IGrHy2YLdnEbCMdtGm4V4UiKrQ=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
       "emacs": "28.1",
       "llama": "1.0"
     },
-    "version": "3.6.0"
+    "version": "3.7.0"
   },
   "wkr-mode": {
     "author": "ril <fenril.nh@gmail.com>",
