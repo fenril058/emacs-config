@@ -75,11 +75,11 @@
         "auctex-devel@gnu.org"
       ]
     },
-    "narHash": "sha256-3ENLZaJSJ8cHQTh1stYegsk5OVisYDvfdkw1+7ArJl4=",
+    "narHash": "sha256-yQFjfRNM6VQjXbJTaGpsLhLx+mOsuESznnqD8fTVC4E=",
     "packageRequires": {
       "emacs": "28.1"
     },
-    "version": "14.2.0"
+    "version": "14.2.1"
   },
   "avy": {
     "author": "Oleh Krehel <ohwoeowho@gmail.com>",
@@ -466,7 +466,7 @@
         "Bozhidar Batsov <bozhidar@batsov.dev>"
       ]
     },
-    "narHash": "sha256-CK/kPDXmN0FmhQeRCrN7u73XQZqG38Id/EdDZR999MA=",
+    "narHash": "sha256-swkdUrrsrSiBk2LwT6SPMHK7YVHX6ews8I1gKmnKodY=",
     "packageRequires": {
       "compat": "30",
       "editorconfig": "0.8.2",
@@ -563,7 +563,7 @@
       "description": "Highlight uncommitted changes using VC",
       "homepage": "https://github.com/dgutov/diff-hl"
     },
-    "narHash": "sha256-aBUMnVML0I6JIMuqyXup7jv+Zy/OWI2qJIEVgXrQD8k=",
+    "narHash": "sha256-eJLZe0dQ2yohkuWT/cERK9XogghjGH3GU62VYQDGo3Q=",
     "packageRequires": {
       "cl-lib": "0.2",
       "emacs": "27.1"
@@ -807,7 +807,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-uHHi3Er34q5h2OUPM+iC+TVv9mLNubtA3sSdYXLxjto=",
+    "narHash": "sha256-frVcJfeuFbeZc0ripgTkDR/C4fP626wvWeVFppWLr20=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -816,7 +816,7 @@
       "transient": "0.7",
       "yaml": "1.2.3"
     },
-    "version": "1.35.0"
+    "version": "1.39.0"
   },
   "embark": {
     "author": "Omar Antolín Camarena <omar@matem.unam.mx>",
@@ -857,7 +857,7 @@
     "meta": {
       "description": "Buffer-local `direnv' support with choice of sync/async"
     },
-    "narHash": "sha256-JKOB34WkNKhYAWm3RFG6CjwDtZziRqaJk/icF1wJGEA=",
+    "narHash": "sha256-/ScAcQ67jbFiW9J1uRJec16HOTjX7yqMm5kn6r2DxAw=",
     "packageRequires": {
       "emacs": "28.1",
       "inheritenv": "0.1"
@@ -879,7 +879,7 @@
         "url": "https://spdx.org/licenses/Apache-2.0.html"
       }
     },
-    "narHash": "sha256-ygN0Rr83GPlpjEAs8drX3JeEMe+iipahGKQBH1c4Y+8=",
+    "narHash": "sha256-FOEnGr3rUgmevhAv33OJBU8dOvOLsUgKzOS51Z7ZSUg=",
     "packageRequires": {
       "emacs": "27.1"
     },
@@ -1405,7 +1405,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-wyMAGLMWCBsjqahfPTlOzRpzmUfdTIV35sJDBhd0awY=",
+    "narHash": "sha256-pUc0b+8lmZc3faUHv7zq0S7wRbIHpZstVPwGiPe3alw=",
     "packageRequires": {
       "compat": "29.1",
       "emacs": "28.1",
@@ -1472,7 +1472,7 @@
         "Kyle Meyer <kyle@kyleam.com>"
       ]
     },
-    "narHash": "sha256-W3ZG0fYdBg4zbpihVwa50euPO7opPvfhj6tLFo+dJSQ=",
+    "narHash": "sha256-sfeBk4sHWBp4odwqDUi+Ed+rXAa5isr3cX6sYEZg2oA=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1517,7 +1517,7 @@
         "Jonas Bernoulli <emacs.magit@jonas.bernoulli.dev>"
       ]
     },
-    "narHash": "sha256-W3ZG0fYdBg4zbpihVwa50euPO7opPvfhj6tLFo+dJSQ=",
+    "narHash": "sha256-sfeBk4sHWBp4odwqDUi+Ed+rXAa5isr3cX6sYEZg2oA=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -1552,7 +1552,7 @@
         "Jason R. Blevins <jblevins@xbeta.org>"
       ]
     },
-    "narHash": "sha256-H94tRqmrhrOZb7VnUPCw2fVSIdVNzPZoW9WfHYt50Yw=",
+    "narHash": "sha256-uBpsChCSYiiH18et+CwMUQ9Pnj/XuYFAGtIeVcTDqvc=",
     "packageRequires": {
       "emacs": "28.1"
     },
@@ -1608,7 +1608,7 @@
     "meta": {
       "description": "minor mode to input Japanese with Mozc"
     },
-    "narHash": "sha256-H3PMT8dLddV5bV5H1tgc5JnCECC9P3aemfvj0uqNJxo=",
+    "narHash": "sha256-/MCr3cj4nYI7dtXwYpjk8QyMD2nm7ApWlZcvG87xXZY=",
     "packageRequires": {
       "emacs": "24.3"
     },
@@ -1744,7 +1744,7 @@
         "Omar Antolín Camarena <omar@matem.unam.mx>, Daniel Mendler <mail@daniel-mendler.de>"
       ]
     },
-    "narHash": "sha256-b1tQ6FfbEyu/kEqpJY6UEYQm5qeM+04bJgoKfXLCxKk=",
+    "narHash": "sha256-zVmqUzACIW8AJiQqfr3gKCGwtqaJUsLT6nwgLYVfFbs=",
     "packageRequires": {
       "compat": "31",
       "emacs": "27.1"
@@ -1800,7 +1800,7 @@
       "description": "Export Org files to Zenn Markdown",
       "homepage": "https://github.com/conao3/ox-zenn.el"
     },
-    "narHash": "sha256-c9Kt5LPer3bN21C+Ppv3W1NVJg71D59hVZekAGkK1pE=",
+    "narHash": "sha256-FHfjavpKe/eRTMBec+mvXNqmDJdN0VBqpXd67AoeTo0=",
     "packageRequires": {
       "emacs": "29.1",
       "org": "9.0"
@@ -2050,7 +2050,7 @@
       "description": "A major-mode for editing Rust source code",
       "homepage": "https://github.com/rust-lang/rust-mode"
     },
-    "narHash": "sha256-OmY1x846GKbnGmJql+5rw5Zn2+el/NlbepXQ7hs3DuY=",
+    "narHash": "sha256-slkN/1tVTTJQdWe5xlOJcVpEys9Tv6NCyCnPItP5oNo=",
     "packageRequires": {
       "emacs": "25.1"
     },
@@ -2233,7 +2233,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-izFEAK7VpZiWmmhtjID/ctojrqi5Fho/fCmDcTzf278=",
+    "narHash": "sha256-NFf3ZgUPETvf7FxCogD4Dw5D58igSH7s27Y76+wZZgE=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
@@ -2433,7 +2433,7 @@
         "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
       }
     },
-    "narHash": "sha256-vNum6v7iTegFSmzX9IGrHy2YLdnEbCMdtGm4V4UiKrQ=",
+    "narHash": "sha256-2JskiZ59S/DpOLbhNyjag0OSOvUhiUb6maSn+nl6ps4=",
     "packageRequires": {
       "compat": "31.1",
       "cond-let": "1.1",
